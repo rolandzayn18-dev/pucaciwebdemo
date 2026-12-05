@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (btnZip) {
         btnZip.addEventListener('click', () => {
-            showDownloadToast('Pucaci-v1.0-Windows.zip', 'Paket game lengkap (~76.8 MB) sedang diunduh ke komputermu.');
+            showDownloadToast('Pucaci-v1.0-Windows.zip', 'Paket game lengkap (~132.8 MB) sedang diunduh ke komputermu.');
         });
     }
 
